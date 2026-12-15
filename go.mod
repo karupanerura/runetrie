@@ -3,7 +3,7 @@ module github.com/karupanerura/runetrie
 go 1.22
 
 require (
-	github.com/google/go-cmp v0.6.0
+	github.com/google/go-cmp v0.7.0
 	github.com/k0kubun/pp v3.0.1+incompatible
 )
 
